@@ -1,0 +1,29 @@
+spring.application.name=Authenticator
+server.port=8090
+server.address=0.0.0.0
+
+# Telegram Bot Configuration
+telegram.bot.token=
+telegram.bot.username=
+
+# Encryption Key (16 characters for AES-128)
+totp.encryption.key=RandomKey1234567
+
+# JWT Configuration
+jwt.secret=MyVerySecretKeyForJwtTokenGenerationChangeThisInProduction123456789
+jwt.expiration=86400000
+
+# Database
+spring.datasource.url=jdbc:h2:file:./data/totp_database
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+spring.jpa.hibernate.ddl-auto=update
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console
+
+# Logging
+logging.level.com.telegramtotp=DEBUG
+logging.level.org.telegram=INFO
